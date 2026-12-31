@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100d19">
+  <title>BTR - Bocchi The Rock!</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+:root{--bg:#100d19;--p:#1d1728;--line:#3a2c49;--pink:#ff78b7;--purple:#b49aff;--muted:#b7acc2;--green:#75e0b0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#48284f,transparent 36%),var(--bg);color:#fbf6ff;font-family:'DM Sans',sans-serif}button,input{font:inherit}a{color:inherit;text-decoration:none}.hidden{display:none!important}.wrap{max-width:1150px;margin:auto;padding:0 22px}.login{min-height:100vh;display:grid;place-items:center;padding:20px}.loginbox,.panel,.stat,.member{background:linear-gradient(145deg,#241b32,#171320);border:1px solid var(--line);border-radius:16px}.loginbox{width:min(440px,100%);padding:28px}.logo{font:700 23px 'Space Grotesk';letter-spacing:1px}.logo span,h1 span{color:var(--pink)}.muted{color:var(--muted);font-size:13px;line-height:1.7}.loginbox h1{font:700 32px 'Space Grotesk';margin:25px 0 4px}.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.role{padding:13px;text-align:left;background:#ffffff08;color:#c8bdcf;border:1px solid var(--line);border-radius:11px}.role.active{border-color:var(--pink);color:white;background:#ff78b71a}.role b{display:block}.field{display:block;font-size:11px;margin:14px 0 7px;color:#e7dcec}.input{width:100%;background:#100d19;border:1px solid var(--line);border-radius:9px;color:white;padding:13px;outline:none}.input:focus{border-color:var(--pink)}.btn{background:var(--pink);color:#261421;border:0;border-radius:9px;padding:13px 17px;font-weight:700;cursor:pointer}.full{width:100%;margin-top:18px}.err{color:#ff8194;font-size:12px;min-height:18px;margin-top:8px}.hint{font-size:11px;color:#9c91a8;line-height:1.6;margin-top:13px}header{height:70px;position:sticky;top:0;z-index:5;background:#100d19ed;backdrop-filter:blur(15px);border-bottom:1px solid #ffffff15}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.navlinks{display:flex;gap:20px;font-size:12px;color:var(--muted)}.navlinks a:hover{color:var(--pink)}.right{display:flex;align-items:center;gap:9px}.pill,.tag{font-size:10px;border:1px solid var(--line);border-radius:99px;padding:8px 10px}.small{background:#ffffff0b;border:1px solid var(--line);color:white;padding:9px 11px;border-radius:8px}.hamb{display:none;background:none;color:white;border:0;font-size:22px}.hero{padding:65px 0 35px;display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:center}.eyebrow{font-size:10px;color:var(--pink);font-weight:700;letter-spacing:2.5px}.hero h1{font:700 clamp(44px,7vw,72px)/1 'Space Grotesk';margin:15px 0}.hero p{color:var(--muted);line-height:1.8;font-size:14px}.art{height:280px;border:1px solid #ffffff24;border-radius:20px;background:linear-gradient(140deg,#71355f,#30203f 60%,#191323);display:grid;place-items:center;position:relative;overflow:hidden}.record{width:185px;height:185px;border-radius:50%;border:6px solid var(--pink);background:repeating-radial-gradient(circle,#171321 0 5px,#34243d 6px 9px);display:grid;place-items:center;box-shadow:0 0 55px #ff78b766;font:700 25px 'Space Grotesk'}.float{position:absolute;background:#17111fee;padding:9px 11px;border-radius:8px;font-size:10px;border:1px solid #ffffff25}.f1{top:15px;left:15px}.f2{bottom:15px;right:15px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0 35px}.stat{padding:16px}.stat b{display:block;font:700 25px 'Space Grotesk';color:var(--pink)}.stat small{font-size:11px;color:var(--muted)}section{padding:24px 0 40px;scroll-margin-top:80px}.head{margin-bottom:18px}.head h2{font:700 27px 'Space Grotesk';margin:6px 0}.head p{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.panel{padding:20px}.panel h3{font:700 17px 'Space Grotesk';margin:0 0 12px}.row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #ffffff12;font-size:13px}.row:last-child{border:0}.row span,.panel p{color:var(--muted)}.green{color:var(--green)}.partners{display:grid;gap:10px}.partner{padding:14px;border:1px solid var(--line);border-radius:10px;background:#ffffff08;display:flex;justify-content:space-between;gap:10px;font-size:12px}.partner a{color:var(--purple);overflow-wrap:anywhere}.event{padding:22px;border:1px dashed #94619b;border-radius:14px;background:#ff78b710}.event strong{font:700 22px 'Space Grotesk';color:var(--pink)}.membertools{display:flex;gap:8px;margin-bottom:12px}.membertools .input{flex:1}.members{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.member{padding:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}.member b{font-size:12px}.member small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.tag{color:var(--purple);white-space:nowrap}.note{font-size:11px;color:#9c91a8;line-height:1.7}.admin{border-left:3px solid var(--pink);padding:12px;background:#ff78b710;color:var(--muted);font-size:12px;line-height:1.7}footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:11px;line-height:1.8}footer b{color:var(--pink)}@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:42px}.art{height:240px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#191323;padding:20px;flex-direction:column}.navlinks.open{display:flex}.hamb{display:block}.members{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.wrap{padding:0 15px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.members{grid-template-columns:1fr}.head{display:block}.hero h1{font-size:49px}.pill{display:none}.membertools{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <div id="loginScreen" class="login">
+    <div class="loginbox">
+      <div class="logo">BTR<span>.</span> MARGA</div>
+      <div class="muted">BOCCHI THE ROCK! • COMMUNITY PORTAL</div>
+      <h1>Welcome back.</h1>
+      <div class="muted">Pilih jenis akun untuk masuk ke website.</div>
+      <div class="roles">
+        <button class="role active" data-role="member" onclick="setRole('member')"><b>♬ Member</b><small>Portal anggota</small></button>
+        <button class="role" data-role="admin" onclick="setRole('admin')"><b>✦ Admin</b><small>Panel pengurus</small></button>
+      </div>
+      <label class="field">USERNAME</label><input id="username" class="input" placeholder="Username bebas">
+      <label class="field">PASSWORD</label><input id="password" class="input" type="password" placeholder="Password">
+      <button class="btn full" onclick="login()">MASUK KE WEBSITE ↗</button>
+      <div id="error" class="err"></div>
+      <div class="hint">Demo login: Member <b>member2024</b> · Admin <b>admin2024</b><br>Username bebas. Ini prototype lokal, bukan autentikasi aman untuk website publik.</div>
+    </div>
+  </div>
+  <div id="site" class="hidden">
+    <header><div class="wrap nav">
+      <a class="logo" href="#home">BTR<span>.</span> MARGA</a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#home">HOME</a><a href="#organization">ORGANIZATION</a><a href="#members">MEMBERS</a><a href="#events">EVENT</a><a href="#partners">PARTNERS</a><a href="#adminPanel" id="adminLink" class="hidden">ADMIN</a>
+      </nav>
+      <div class="right"><span id="userPill" class="pill"></span><button class="small" onclick="logout()">LOGOUT</button><button class="hamb" onclick="navlinks.classList.toggle('open')">☰</button></div>
+    </div></header>
+    <main class="wrap">
+      <section class="hero" id="home">
+        <div><div class="eyebrow">COMMUNITY PORTAL • EST. 2024</div><h1>LET'S GROW<br><span>TOGETHER!</span></h1><p>Selamat datang di BTR — Bocchi The Rock! Marga. Tempat berkumpul, berkembang, dan membangun pertemanan bersama.</p><div class="admin">MARGA BTEER — LET'S GROW TOGETHER! 🚀</div></div>
+        <div class="art"><div class="float f1">♪ BOCCHI THE ROCK! MARGA</div><div class="record">ぼっち</div><div class="float f2">COMMUNITY • UNITY • MUSIC</div></div>
+      </section>
+      <div class="stats"><div class="stat"><b>2</b><small>Anniversary</small></div><div class="stat"><b id="countTop">43</b><small>Total member</small></div><div class="stat"><b class="green">OPEN</b><small>Status member</small></div><div class="stat"><b>2024</b><small>Tahun berdiri</small></div></div>
+      <section id="organization">
+        <div class="head"><div class="eyebrow">ORGANIZATION PROFILE</div><h2>Informasi Marga</h2><p>Identitas dan pengurus BTR Marga.</p></div>
+        <div class="grid">
+          <div class="panel"><h3>Organization Details</h3><div class="row"><span>Nama</span><b>BTR (Bocchi The Rock!)</b></div><div class="row"><span>Anniversary</span><b>2 Tahun</b></div><div class="row"><span>Tanggal berdiri</span><b>21/12/2024</b></div><div class="row"><span>Status member</span><b class="green">OPEN</b></div><div class="row"><span>Jumlah anggota</span><b id="countInfo">43</b></div></div>
+          <div class="panel"><h3>Owner &amp; Administration</h3><div class="row"><span>Owner</span><b>Watakochi</b></div><div class="row"><span>Admin</span><b>Megumin</b></div><div class="row"><span>Akun TikTok OFC</span><b>BOCCHI THE ROCK || OFC</b></div><p>Terima kasih kepada seluruh member yang ikut membangun komunitas ini. Mari tumbuh bersama dengan saling menghargai.</p></div>
+        </div>
+      </section>
+      <section id="members">
+        <div class="head"><div class="eyebrow">COMMUNITY DIRECTORY</div><h2>Daftar Anggota</h2><p>Daftar anggota BTR Marga.</p></div>
+        <input id="search" class="input" placeholder="Cari nama anggota..." oninput="renderMembers()" style="max-width:360px;margin-bottom:13px">
+        <div id="memberTools" class="membertools hidden"><input id="newMember" class="input" placeholder="Nama anggota baru"><button class="btn" onclick="addMember()">+ Tambah</button></div>
+        <div id="memberList" class="members"></div><p class="note">Daftar awal berisi 43 slot sementara. Admin dapat menambahkan dan menghapus anggota. Ganti nama placeholder dengan data anggota sebenarnya.</p>
+      </section>
+      <section id="events"><div class="head"><div class="eyebrow">COMMUNITY ACTIVITIES</div><h2>Event &amp; Announcement</h2></div><div class="event"><div class="eyebrow">UPCOMING EVENT</div><strong>COMMINGSOON</strong><p class="muted">Event BTR Marga sedang dipersiapkan. Pantau pengumuman komunitas untuk informasi selanjutnya.</p></div></section>
+      <section id="partners"><div class="head"><div class="eyebrow">FRIENDS &amp; COLLABORATION</div><h2>Website &amp; Partner</h2></div><div class="partners"><div class="partner"><b>Queen Grosir Top Up</b><a href="https://queen.grosirtopup.com" target="_blank" rel="noopener">queen.grosirtopup.com ↗</a></div><div class="partner"><b>Shiroine</b><a href="https://shiroine.com" target="_blank" rel="noopener">shiroine.com ↗</a></div></div></section>
+      <section><div class="head"><div class="eyebrow">OFFICIAL SOCIAL ACCOUNT</div><h2>Akun TikTok OFC</h2></div><div class="panel"><h3>BOCCHI THE ROCK || OFC</h3><p class="muted">Nama akun TikTok komunitas. Link profil belum ditambahkan.</p></div></section>
+      <section id="adminPanel" class="hidden"><div class="head"><div class="eyebrow">RESTRICTED AREA</div><h2>Admin Control Panel</h2><p>Kelola daftar anggota pada browser ini.</p></div><div class="grid"><div class="panel"><h3>Tambah Anggota</h3><input id="adminName" class="input" placeholder="Nama anggota"><button class="btn full" onclick="addAdminMember()">SIMPAN ANGGOTA</button></div><div class="panel"><h3>Pengelolaan Data</h3><p class="muted">Admin dapat menghapus anggota dari daftar melalui tombol × di samping nama anggota.</p><button class="small" onclick="resetMembers()">Reset 43 slot demo</button></div></div><p class="note">Data disimpan di localStorage browser, belum tersinkronisasi antarperangkat.</p></section>
+    </main>
+    <footer><div class="wrap"><b>BTR — BOCCHI THE ROCK!</b><br>MARGA BTEER — LET'S GROW TOGETHER! 🚀<br>Community fan portal; tidak berafiliasi dengan pemegang hak cipta anime.</div></footer>
+  </div>
+  <script>
+let role='member',activeRole='',activeUser='';const defaults=Array.from({length:43},(_,i)=>({name:'Member '+String(i+1).padStart(2,'0'),role:'Member'}));let members;try{members=JSON.parse(localStorage.getItem('btr_members'))||defaults}catch(e){members=defaults}
+function setRole(r){role=r;document.querySelectorAll('.role').forEach(x=>x.classList.toggle('active',x.dataset.role===r));document.getElementById('error').textContent=''}
+function login(){let u=document.getElementById('username').value.trim(),p=document.getElementById('password').value;if(!u){error.textContent='Username wajib diisi.';return}if(p!==(role==='admin'?'admin2024':'member2024')){error.textContent='Password salah untuk jenis akun yang dipilih.';return}activeUser=u;activeRole=role;loginScreen.classList.add('hidden');site.classList.remove('hidden');userPill.textContent=u+' • '+role.toUpperCase();adminLink.classList.toggle('hidden',role!=='admin');adminPanel.classList.toggle('hidden',role!=='admin');memberTools.classList.toggle('hidden',role!=='admin');renderMembers();updateCount();window.scrollTo(0,0)}
+function logout(){activeUser='';activeRole='';site.classList.add('hidden');loginScreen.classList.remove('hidden');password.value='';error.textContent=''}
+function updateCount(){countTop.textContent=countInfo.textContent=members.length}
+function renderMembers(){let q=(search.value||'').toLowerCase();memberList.innerHTML='';let arr=members.filter(x=>x.name.toLowerCase().includes(q));if(!arr.length){memberList.textContent='Anggota tidak ditemukan.';return}arr.forEach(m=>{let i=members.indexOf(m),el=document.createElement('div');el.className='member';let info=document.createElement('div'),b=document.createElement('b'),s=document.createElement('small');b.textContent=m.name;s.textContent=m.role||'Member';info.append(b,s);el.append(info);let t=document.createElement('span');t.className='tag';t.textContent='MEMBER';el.append(t);if(activeRole==='admin'){let d=document.createElement('button');d.className='small';d.textContent='×';d.onclick=()=>{if(confirm('Hapus '+m.name+'?')){members.splice(i,1);save()}};el.append(d)}memberList.append(el)})}
+function save(){localStorage.setItem('btr_members',JSON.stringify(members));updateCount();renderMembers()}
+function addNamed(n){n=n.trim();if(!n)return alert('Masukkan nama anggota.');if(members.some(m=>m.name.toLowerCase()===n.toLowerCase()))return alert('Nama sudah terdaftar.');members.push({name:n,role:'Member'});save()}
+function addMember(){addNamed(newMember.value);newMember.value=''}function addAdminMember(){addNamed(adminName.value);adminName.value=''}
+function resetMembers(){if(confirm('Kembalikan daftar ke 43 slot demo?')){members=defaults.map(x=>({...x}));save()}}
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&!loginScreen.classList.contains('hidden'))login()});
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));updateCount();
+  </script>
+</body>
+</html>
